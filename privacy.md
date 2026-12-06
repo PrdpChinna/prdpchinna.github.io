@@ -1,5 +1,5 @@
 ---
-title: SpeedometerX : AdFree Privacy Policy
+title: SpeedometerX AdFree - Privacy Policy
 ---
 
 # Privacy Policy for Speedometer
