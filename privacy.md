@@ -15,9 +15,9 @@ stores them in your own Google Drive.
 
 ## Location data
 
-The App uses your device's precise location (GPS) to show your speed and to record trips:
-the route, times, distance and speeds. Location is used only while the speedometer is on
-screen or while you are recording a trip.
+The App uses your device's precise location (GPS) only while you are tracking a trip, which
+you can start from the App, its widget, the Quick Settings tile or the watch. While tracking,
+a notification is always shown. The App does not use location in the background otherwise.
 
 ## Data stored on your device
 
@@ -69,8 +69,9 @@ recorded route itself is not sent; it is drawn on your device. See the
 
 ## Wear OS watch
 
-If you use the watch app, trips and settings are exchanged between your phone and watch
-through Google Play services. This data stays on your own devices.
+If you use the watch app, the phone sends live speed and trip statistics to your watch, the
+watch can start and stop tracking, and trips recorded on the watch are copied to your phone.
+This happens through Google Play services between your own devices only.
 
 ## Purchases and reviews
 
