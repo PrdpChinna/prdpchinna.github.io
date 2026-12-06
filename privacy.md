@@ -1,5 +1,5 @@
 ---
-title: Speedometer Privacy Policy
+title: SpeedometerX : AdFree Privacy Policy
 ---
 
 # Privacy Policy for Speedometer
@@ -98,7 +98,7 @@ remove the App's data in your Google Drive settings.
 
 ## How to delete your data {#delete-your-data}
 
-Speedometer keeps your trips on your device and, if you turned it on, in a hidden folder
+**SpeedometerX : AdFree** on Google Play, published by **PrdpLabs** keeps your trips on your device and, if you turned it on, in a hidden folder
 in your own Google Drive. The developer never receives or stores your data.
 
 **Delete your trips and your Google Drive backup**
