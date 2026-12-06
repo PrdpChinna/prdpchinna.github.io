@@ -1,0 +1,12 @@
+---
+title: Speedometer
+---
+
+# Speedometer
+
+Speedometer is a GPS speedometer and trip tracker for Android and Wear OS. It shows your
+current speed, records trips with their routes, warns you when you go over a speed limit you
+set, and can back your trips up to your own Google Drive if you choose to.
+
+- [Privacy Policy](privacy)
+- Contact: [prdplabs@gmail.com](mailto:prdplabs@gmail.com)
