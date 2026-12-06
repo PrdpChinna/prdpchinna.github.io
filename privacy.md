@@ -96,6 +96,28 @@ delete your Google Drive backup. Uninstalling the App removes all data stored on
 A Google Drive backup stays in your Drive until you delete it from the App, or until you
 remove the App's data in your Google Drive settings.
 
+## How to delete your data {#delete-your-data}
+
+Speedometer keeps your trips on your device and, if you turned it on, in a hidden folder
+in your own Google Drive. The developer never receives or stores your data.
+
+**Delete your trips and your Google Drive backup**
+1. Open Speedometer and go to **Settings → Data management**.
+2. Tap **Delete all trip data**.
+3. To remove the Google Drive backup as well, choose to delete it from Google Drive when asked.
+
+**Delete only the Google Drive backup**
+1. Go to **Settings → Data management**.
+2. Tap **Unlink Google Account**, then choose **Unlink & delete backup from Google Drive**.
+
+You can also remove Speedometer's access in your Google Account settings, or delete its
+hidden data in Google Drive under **Settings → Manage apps → Speedometer → Delete hidden app data**.
+
+**What is deleted:** all trips and their recorded routes, names and notes.
+**What is kept:** backup files you exported yourself, which you manage. Uninstalling the app
+removes everything stored on the device. Deletion takes effect immediately; nothing is kept
+by the developer.
+
 ## Children's privacy
 
 The App is not directed at children under 13 and does not knowingly collect personal
