@@ -38,6 +38,11 @@ a Google account.
   connection. It never passes through any server run by the developer.
 - **Access:** the App requests only the `drive.appdata` permission, which is limited to its
   own folder. Access is granted and managed by Google on your device.
+- **Account and device identifiers:** when you choose a Google account, the App stores that
+  account's email address on your device only (excluded from system backups and never sent to
+  the developer) to show which account is linked and request Drive access. Each backup also
+  includes a random per-install ID in its Drive metadata so your phones can merge trips safely.
+  Unlinking removes the email address from the App.
 - **Your control:** **Unlink Google Account** stops backups and removes the App's access to
   your Drive. You can also choose to delete the backup from Google Drive when you unlink,
   or when you delete all trip data. You can remove the App's access at any time from your
