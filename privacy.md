@@ -1,0 +1,109 @@
+---
+title: Speedometer Privacy Policy
+---
+
+# Privacy Policy for Speedometer
+
+**Last updated: December 6, 2026**
+
+Speedometer ("the App") is a GPS speedometer and trip tracker for Android and Wear OS. This
+policy explains what data the App uses, where it goes, and how you control it.
+
+**In short:** the developer does not run any servers and never receives your data. Your trips
+stay on your device, unless you choose to export them or turn on Google Drive backup, which
+stores them in your own Google Drive.
+
+## Location data
+
+The App uses your device's precise location (GPS) to show your speed and to record trips:
+the route, times, distance and speeds. Location is used only while the speedometer is on
+screen or while you are recording a trip.
+
+## Data stored on your device
+
+Trips you record, along with their names, notes and routes, are stored on your device. The
+App has no analytics, no advertising and no tracking of any kind.
+
+## Google Drive backup (optional)
+
+Google Drive backup is off until you turn it on in **Settings → Data management** and choose
+a Google account.
+
+- **What is sent:** your finished trips, including their precise routes, times, names and
+  notes. App settings are not included.
+- **Where it goes:** a hidden app folder (the "appDataFolder") in **your own** Google Drive.
+  The App can see only this folder: it cannot see or change any other file in your Drive.
+  Other apps, and the developer, cannot see this folder.
+- **How:** the data is sent directly from your device to Google over an encrypted (HTTPS)
+  connection. It never passes through any server run by the developer.
+- **Access:** the App requests only the `drive.appdata` permission, which is limited to its
+  own folder. Access is granted and managed by Google on your device.
+- **Your control:** **Unlink Google Account** stops backups and removes the App's access to
+  your Drive. You can also choose to delete the backup from Google Drive when you unlink,
+  or when you delete all trip data. You can remove the App's access at any time from your
+  Google Account settings as well.
+
+Data stored in Google Drive is also covered by
+[Google's Privacy Policy](https://policies.google.com/privacy).
+
+Speedometer's use of information received from Google APIs will adhere to the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
+including the Limited Use requirements.
+
+## Backup files you export
+
+You can save a backup file of your trips, or export a trip, to a place you choose. These
+files contain precise routes and are not encrypted, so keep them somewhere only you can reach.
+
+## Android system backup
+
+If Android backup is turned on for your device, Android may back up the App's settings to
+your Google account. Your trip history is excluded from this backup.
+
+## Maps
+
+When you open a trip's map, the map images are downloaded from OpenStreetMap's servers. Like
+any website, those servers receive your IP address and the map area being loaded. Your
+recorded route itself is not sent; it is drawn on your device. See the
+[OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
+
+## Wear OS watch
+
+If you use the watch app, trips and settings are exchanged between your phone and watch
+through Google Play services. This data stays on your own devices.
+
+## Purchases and reviews
+
+Optional support purchases are handled by Google Play. The App never sees your payment
+details. The App may also ask you to rate it through Google Play's in-app review.
+
+## Permissions
+
+| Permission | Purpose |
+|------------|---------|
+| Location (precise and approximate) | Show your speed and record trips |
+| Foreground service (location) | Keep recording a trip while the App is in the background |
+| Notifications | Show your speed and trip progress while recording |
+| Internet | Map images, and Google Drive backup if you turn it on |
+| Vibration | Haptic alerts when you go over your speed limit |
+
+## Keeping and deleting your data
+
+Trips stay on your device until you delete them, or until auto-delete removes them if you
+turned it on. **Settings → Data management → Delete all trip data** erases them, and can also
+delete your Google Drive backup. Uninstalling the App removes all data stored on your device.
+A Google Drive backup stays in your Drive until you delete it from the App, or until you
+remove the App's data in your Google Drive settings.
+
+## Children's privacy
+
+The App is not directed at children under 13 and does not knowingly collect personal
+information from them.
+
+## Changes to this policy
+
+If this policy changes, the new version will be posted here with a new "Last updated" date.
+
+## Contact
+
+Questions about this policy: [prdplabs@gmail.com](mailto:prdplabs@gmail.com)
