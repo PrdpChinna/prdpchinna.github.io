@@ -1,12 +1,12 @@
 ---
-title: SpeedometerX AdFree - Privacy Policy
+title: "Speedometer (SpeedometerX : AdFree) - Privacy Policy"
 ---
 
 # Privacy Policy for Speedometer
 
 **Last updated: December 6, 2026**
 
-Speedometer ("the App") is a GPS speedometer and trip tracker for Android and Wear OS. This
+**Speedometer** (listed on Google Play as **SpeedometerX : AdFree**, published by **PrdpLabs**; "the App") is a GPS speedometer and trip tracker for Android and Wear OS. This
 policy explains what data the App uses, where it goes, and how you control it.
 
 **In short:** the developer does not run any servers and never receives your data. Your trips
@@ -98,7 +98,7 @@ remove the App's data in your Google Drive settings.
 
 ## How to delete your data {#delete-your-data}
 
-**SpeedometerX : AdFree** on Google Play, published by **PrdpLabs** keeps your trips on your device and, if you turned it on, in a hidden folder
+**Speedometer** (**SpeedometerX : AdFree** on Google Play, published by **PrdpLabs**) keeps your trips on your device and, if you turned it on, in a hidden folder
 in your own Google Drive. The developer never receives or stores your data.
 
 **Delete your trips and your Google Drive backup**
