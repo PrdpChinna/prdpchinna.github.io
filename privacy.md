@@ -10,8 +10,8 @@ title: "Speedometer (SpeedometerX : AdFree) - Privacy Policy"
 policy explains what data the App uses, where it goes, and how you control it.
 
 **In short:** the developer does not run any servers and never receives your data. Your trips
-stay on your device, unless you choose to export them or turn on Google Drive backup, which
-stores them in your own Google Drive.
+stay on your device, unless you choose to export them or turn on Google Drive sync & backup,
+which syncs your app's trip history across your devices using a hidden app folder in your own Google Drive.
 
 ## Location data
 
@@ -24,10 +24,10 @@ a notification is always shown. The App does not use location in the background 
 Trips you record, along with their names, notes and routes, are stored on your device. The
 App has no analytics, no advertising and no tracking of any kind.
 
-## Google Drive backup (optional)
+## Google Drive sync & backup (optional)
 
-Google Drive backup is off until you turn it on in **Settings → Data management** and choose
-a Google account.
+Google Drive sync & backup is off until you turn it on in **Settings → Data management** and
+choose a Google account to sync and merge your trip history across your Android devices.
 
 - **What is sent:** your finished trips, including their precise routes, times, names and
   notes. App settings are not included.
