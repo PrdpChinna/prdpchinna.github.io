@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <rect width="108" height="108" fill="#0F172A"/>
+  <!-- Outer shadow ring for 3D depth effect -->
+  <circle cx="54" cy="54" r="34" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Main gauge outer ring -->
+  <circle cx="54" cy="54" r="30" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Inner bezel ring for depth -->
+  <circle cx="54" cy="54" r="25" fill="none" stroke="rgba(255,255,255,0.267)" stroke-width="1"/>
+  <!-- Green zone arc (low speed): 225° to 180° -->
+  <path d="M32.8,75.2 A30,30 0 0,1 24,54" fill="none" stroke="#81C784" stroke-width="5" stroke-linecap="round"/>
+  <!-- Yellow zone arc (medium speed): 180° to 90° -->
+  <path d="M24,54 A30,30 0 0,1 54,24" fill="none" stroke="#FFD54F" stroke-width="5" stroke-linecap="round"/>
+  <!-- Red zone arc (high speed): 90° to 315° -->
+  <path d="M54,24 A30,30 0 0,1 75.2,75.2" fill="none" stroke="#E57373" stroke-width="5" stroke-linecap="round"/>
+  <!-- Tick marks -->
+  <line x1="32.8" y1="75.2" x2="36.3" y2="71.7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="54" x2="29" y2="54" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="32.8" y1="32.8" x2="36.3" y2="36.3" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="24" x2="54" y2="29" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="75.2" y1="32.8" x2="71.7" y2="36.3" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="84" y1="54" x2="79" y2="54" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="75.2" y1="75.2" x2="71.7" y2="71.7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Speed needle -->
+  <path d="M54,54 L52,56 L70,40 L72,42 L56,56 Z" fill="#64FFDA"/>
+  <!-- Center hub -->
+  <circle cx="54" cy="54" r="5" fill="#FFFFFF"/>
+</svg>

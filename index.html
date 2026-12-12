@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpeedometerX: Ad-Free GPS Speedometer for Android &amp; Wear OS</title>
+<meta name="description" content="Free GPS speedometer for Android and Wear OS. Speed limit alerts, windshield HUD mode and trip maps colored by speed. No ads, no trackers, no account.">
+<link rel="canonical" href="https://speedometer.prdplab.com/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f3d3b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrdpLabs">
+<meta property="og:url" content="https://speedometer.prdplab.com/">
+<meta property="og:title" content="SpeedometerX: the GPS speedometer that tracks roads, not you">
+<meta property="og:description" content="Speed limit alerts, windshield HUD mode and trip maps colored by speed. No ads, no trackers, no account.">
+<meta property="og:image" content="https://speedometer.prdplab.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Speedometer gauge reading 40 mph beside the words Tracks roads. Not you.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "PrdpLabs",
+      "alternateName": "SpeedometerX by PrdpLabs",
+      "url": "https://speedometer.prdplab.com/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "SpeedometerX",
+      "alternateName": ["Speedometer", "SpeedometerX : AdFree", "Speedometer: GPS Speed & HUD"],
+      "description": "Free, ad-free GPS speedometer and trip tracker for Android and Wear OS.",
+      "url": "https://speedometer.prdplab.com/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.prdpchinna.speedometer",
+      "image": "https://speedometer.prdplab.com/img/share.jpg",
+      "screenshot": "https://speedometer.prdplab.com/img/phone-analog.webp",
+      "operatingSystem": "Android 8.0 or later, Wear OS 3 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "PrdpLabs", "email": "prdplabs@gmail.com" }
+    }
+  ]
+}
+</script>
+<style>
+:root {
+  --teal: #0f3d3b;
+  --deep: #061918;
+  --ink: #f1faf7;
+  --soft: #a8cdc6;
+  --line: #24524f;
+  --mint: #64ffda;
+  --pale: #d6f3ea;
+  --green: #81c784;
+  --yellow: #ffd54f;
+  --red: #ff6b6b;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--ink);
+  font: 1.0625rem/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h1, h2 { font-weight: 800; letter-spacing: -.03em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6.2vw, 4.5rem); line-height: 1.02; }
+h2 { font-size: clamp(1.9rem, 3.8vw, 2.9rem); line-height: 1.1; }
+h3, dt { font-size: 1.0625rem; font-weight: 700; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+section { padding-block: clamp(4rem, 9vw, 7rem); }
+.text { max-width: 34rem; }
+.text p { margin-top: 1.1rem; color: var(--soft); }
+
+/* Hero */
+.hero { padding-block: 0; background: linear-gradient(var(--teal), var(--deep)); }
+.top { display: flex; align-items: center; justify-content: space-between; padding-block: 1.25rem; }
+.brand { display: flex; align-items: center; gap: .65rem; font-weight: 700; }
+.brand img { border-radius: 9px; }
+.top nav { display: flex; gap: 1.5rem; color: var(--soft); font-size: .95rem; }
+.hero-grid { display: grid; gap: 3rem; }
+.hero-copy { padding-top: clamp(2rem, 6vw, 5rem); }
+.hero-copy p { max-width: 33rem; margin-top: 1.4rem; font-size: 1.1875rem; color: var(--soft); }
+.hero-copy .fine { margin-top: 1rem; font-size: .95rem; }
+.button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: .95rem 1.6rem;
+  border-radius: 999px;
+  background: var(--mint);
+  color: #04211f;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { background: #fff; }
+.phone { height: 520px; overflow: hidden; }
+.phone img { width: 330px; margin-inline: auto; border-radius: 37px 37px 0 0; }
+
+/* Ribbon speedometer under the hero: 0-120 mph, lit to the 40 mph on the phone */
+.ribbon { padding-block: 1.1rem .9rem; border-top: 1px solid var(--line); }
+.ticks { position: relative; height: 26px; }
+.ticks i {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--green) 25%, var(--yellow) 25% 45.8%, var(--red) 45.8%);
+  -webkit-mask: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 9px);
+  mask: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 9px);
+  opacity: .28;
+}
+.ticks i + i { opacity: 1; clip-path: inset(0 66.6% 0 0); animation: sweep 1.4s cubic-bezier(.2, .7, .2, 1) backwards; }
+@keyframes sweep { from { clip-path: inset(0 100% 0 0); } }
+.scale { display: flex; justify-content: space-between; margin-top: .35rem; font-size: .8rem; font-variant-numeric: tabular-nums; color: var(--soft); }
+.scale span { display: flex; justify-content: center; width: 0; }
+
+/* Gauges */
+.gauges { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1rem; margin-top: 3rem; text-align: center; }
+.gauges figure:first-child { grid-column: 1 / -1; }
+.gauges img { width: min(100%, 320px); margin-inline: auto; border-radius: 50%; }
+.gauges figcaption { margin-top: .9rem; font-weight: 700; }
+
+.split { display: grid; gap: 2.5rem; align-items: center; }
+.limit { padding-top: 0; }
+.limit img { width: min(100%, 480px); margin-inline: auto; border-radius: 28px; }
+.over { color: var(--red); }
+
+.hud { background: #000; padding-block: 0; }
+.hud .text { padding-top: clamp(4rem, 9vw, 7rem); }
+.hud img { width: min(100%, 520px); margin-inline: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 12% 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12% 88%, transparent); }
+
+.trip { display: grid; gap: 1.25rem; margin-top: 3rem; }
+.trip img { border-radius: 20px; border: 1px solid var(--line); }
+.charts { display: grid; gap: 1.25rem; align-content: start; }
+.charts p { color: var(--soft); }
+.note { margin-top: 1rem; font-size: .9rem; color: var(--soft); }
+
+.beyond { border-top: 1px solid var(--line); }
+.beyond .split { align-items: start; }
+.beyond dl > div { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.beyond dl > div:first-child { padding-top: 0; }
+.beyond dd { color: var(--soft); }
+
+/* Privacy */
+.private { background: var(--pale); color: #0a2b29; }
+.private :focus-visible { outline-color: #0a2b29; }
+.private dl { display: grid; gap: 1.75rem 3.5rem; margin-top: 2.5rem; }
+.private dd { margin-top: .25rem; color: #2c524e; }
+
+.faq .qa { display: grid; gap: 2.25rem 3.5rem; margin-top: 2.5rem; }
+.faq p { margin-top: .4rem; color: var(--soft); }
+
+footer { padding-block: clamp(3.5rem, 8vw, 6rem) 2.5rem; background: linear-gradient(var(--deep), var(--teal)); }
+.legal { margin-top: clamp(3rem, 7vw, 5rem); padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--soft); }
+.legal nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; color: var(--ink); }
+.legal p { max-width: 46rem; margin-top: 1rem; }
+
+@media (min-width: 800px) {
+  .hero-grid { grid-template-columns: 1.25fr 1fr; gap: 4rem; }
+  .phone { height: 640px; }
+  .phone img { width: 390px; border-radius: 43px 43px 0 0; }
+  .gauges { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .gauges figure:first-child { grid-column: auto; }
+  .split { grid-template-columns: 1fr 1fr; gap: 5rem; }
+  .limit .text { order: 2; }
+  .hud .text { padding-block: 0; }
+  .trip { grid-template-columns: 5fr 7fr; gap: 2rem; }
+  .charts { gap: 2rem; }
+  .private dl, .faq .qa { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticks i + i { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span class="brand"><img src="/icon.svg" width="36" height="36" alt="">Speedometer</span>
+      <nav aria-label="Policies"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1>The GPS speedometer that tracks roads, not you.</h1>
+        <p>Speedometer shows your live speed on a big, clear gauge, warns you when you’re over your limit and maps every trip. It’s free, with no ads, no trackers and no account.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.prdpchinna.speedometer">Get it on Google Play</a>
+        <p class="fine">For Android 8.0 or later, with a watch app for Wear OS 3 or later.</p>
+      </div>
+      <div class="phone"><img src="/img/phone-analog.webp" width="653" height="1411" fetchpriority="high" alt="Speedometer app showing 40 mph on an analog gauge with green, yellow and red speed zones"></div>
+    </div>
+  </div>
+  <div class="ribbon" aria-hidden="true">
+    <div class="wrap">
+      <div class="ticks"><i></i><i></i></div>
+      <div class="scale"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span><span>120</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="text">
+        <h2>Pick the gauge you read fastest</h2>
+        <p>Use mph, km/h, m/s or knots, on a scale that goes up to 310 mph (500 km/h). Set your own green, yellow and red speed zones, or start from a preset for driving, cycling, walking or boating.</p>
+      </div>
+      <div class="gauges">
+        <figure><img src="/img/gauge-modern.webp" width="498" height="498" loading="lazy" alt="Modern analog gauge with a glowing needle at 40 mph"><figcaption>Modern</figcaption></figure>
+        <figure><img src="/img/gauge-digital.webp" width="498" height="498" loading="lazy" alt="Digital gauge with a large 33 mph readout"><figcaption>Digital</figcaption></figure>
+        <figure><img src="/img/gauge-classic.webp" width="498" height="498" loading="lazy" alt="Classic analog gauge with the needle at 34 mph"><figcaption>Classic</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="limit">
+    <div class="wrap split">
+      <div class="text">
+        <h2>Know when you’re <span class="over">over the limit</span></h2>
+        <p>Set a speed limit and the readout turns red when you pass it. Add a beep or a spoken warning, with a vibration if you want one.</p>
+        <p>The app can also read your speed aloud at regular intervals, even with the screen off.</p>
+      </div>
+      <img src="/img/over-limit.webp" width="644" height="644" loading="lazy" alt="Digital gauge in red at 47 mph under a Speed Limit Exceeded warning for a 45 mph limit">
+    </div>
+  </section>
+
+  <section class="hud">
+    <div class="wrap split">
+      <div class="text">
+        <h2>A windshield HUD for night drives</h2>
+        <p>Lay your phone flat on the dashboard. HUD mode mirrors the numbers, so their reflection reads the right way round in the glass.</p>
+        <p>For a dash mount, there are full-screen and landscape views too.</p>
+      </div>
+      <img src="/img/hud.webp" width="1080" height="1415" loading="lazy" alt="Illustration of HUD mode: a phone on the dashboard reflects 45 mph onto the windshield at night">
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="text">
+        <h2>Every trip, mapped by speed</h2>
+        <p>Your route is drawn in your own speed zones, so you can see where the traffic was slow and where the road opened up. Recording continues in the background and can pause by itself when you stop.</p>
+      </div>
+      <div class="trip">
+        <img src="/img/trip-map.webp" width="561" height="843" loading="lazy" alt="Trip map from San Francisco over the Golden Gate Bridge, with the route colored green, yellow and red by speed">
+        <div class="charts">
+          <img src="/img/chart-speed.webp" width="898" height="284" loading="lazy" alt="Speed profile chart for a 27-minute trip, peaking at 63.6 mph">
+          <img src="/img/chart-distribution.webp" width="898" height="303" loading="lazy" alt="Speed distribution chart showing most of the trip between 20 and 30 mph">
+          <p>Each trip has charts for speed, elevation and acceleration. Statistics add up your week, your month and your last three months.</p>
+          <p>Search and tag your trips, then export them as GPX or CSV whenever you like.</p>
+        </div>
+      </div>
+      <p class="note">Demo trip. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+    </div>
+  </section>
+
+  <section class="beyond">
+    <div class="wrap split">
+      <div class="text">
+        <h2>A Wear OS speedometer, with or without your phone</h2>
+        <p>See your speed on your watch, and start, pause or stop a trip on your phone from your wrist.</p>
+        <p>Leaving the phone behind? The watch can record with its own GPS and copy the trip to your phone later. There’s also a Tile and a watch face complication.</p>
+      </div>
+      <dl>
+        <div><dt>Notification</dt><dd>Your live speed stays in the notification while a trip is recording.</dd></div>
+        <div><dt>Floating window</dt><dd>Switch to another app and your speed stays on top, with Pause and Stop.</dd></div>
+        <div><dt>Widget and Quick Settings tile</dt><dd>Start a trip without opening the app.</dd></div>
+        <div><dt>Tablets and foldables</dt><dd>Layouts made for large screens, not stretched to fit them.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="private">
+    <div class="wrap">
+      <h2>Your trips are nobody else’s business</h2>
+      <dl>
+        <div><dt>No ads, ever</dt><dd>Every feature is free. Optional tips support the app and unlock nothing.</dd></div>
+        <div><dt>No trackers and no account</dt><dd>There are no analytics in the app, and nothing to sign up for.</dd></div>
+        <div><dt>No servers</dt><dd>Trips are stored on your phone. PrdpLabs runs no servers and never receives them.</dd></div>
+        <div><dt>Google Drive backup, only if you want it</dt><dd>It’s off until you turn it on. Then it backs up your trips and merges them across your Android devices, using a hidden app folder in your own Google Drive. The app can’t see any of your other files. <a href="/privacy">Read the privacy policy</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Common questions</h2>
+      <div class="qa">
+        <div><h3>How accurate is a GPS speedometer?</h3><p>With a clear view of the sky, GPS speed is usually close to your true speed, and the app shows the current GPS accuracy. Many car speedometers read slightly high by design, so a small difference is normal. Readings can lag or drop out in tunnels and near tall buildings.</p></div>
+        <div><h3>Does it work without internet?</h3><p>Yes. Speed and trip recording use your phone’s satellite receiver. Only map images, and Google Drive backup if you turn it on, need a connection.</p></div>
+        <div><h3>Can I use it for cycling, walking or boating?</h3><p>Yes. Presets set the unit, gauge range, speed zones and auto-pause for each activity. The boating preset uses knots.</p></div>
+        <div><h3>When does it use my location?</h3><p>Only while you’re tracking a trip, and a notification is always shown while it does.</p></div>
+        <div><h3>Which devices does it support?</h3><p>Phones and tablets with Android 8.0 or later, and watches with Wear OS 3 or later. There’s no iPhone version.</p></div>
+        <div><h3>What is it called on Google Play?</h3><p>SpeedometerX : AdFree. In some countries it’s listed as Speedometer: GPS Speed &amp; HUD. Both are the same app, published by PrdpLabs.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>See your real speed on your next trip</h2>
+    <a class="button" href="https://play.google.com/store/apps/details?id=com.prdpchinna.speedometer">Get it on Google Play</a>
+    <div class="legal">
+      <nav aria-label="Footer"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="mailto:prdplabs@gmail.com">prdplabs@gmail.com</a></nav>
+      <p>Set up the app before you start moving, and always follow posted signs and local laws. GPS speed is for information only and doesn’t replace your vehicle’s speedometer.</p>
+      <p>© 2026 PrdpLabs. Android, Google Play, Google Drive and Wear OS are trademarks of Google LLC.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
