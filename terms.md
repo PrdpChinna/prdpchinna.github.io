@@ -16,7 +16,7 @@ For details on what data the App uses and how you control it, see the [Privacy P
 
 Operating a vehicle, motorcycle, bicycle, or boat requires your full attention.
 
-- **Set up before moving:** Configure units, gauges, activity presets, Head-Up Display (HUD) mode, speed alerts, voice announcements, and trip recording only while stationary in a safe, lawful place. Do not browse trip history, charts, maps, or settings—or interact with phone or watch controls—while moving.
+- **Set up before moving:** Configure units, gauges, activity presets, Head-Up Display (HUD) mode, speed alerts, voice announcements, and trip recording only while stationary in a safe, lawful place. Do not browse trip history, charts, maps, or settings or interact with phone or watch controls while moving.
 - **Safe mounting:** If you place your device on a dashboard or mount (including in windshield HUD mode), secure it firmly so it cannot obstruct your view of the road, interfere with vehicle controls or airbags, or come loose during sudden stops.
 - **Traffic laws come first:** You are solely responsible for operating your vehicle safely and obeying all posted speed limits, hands-free / distracted-driving laws, and device-mounting regulations in your jurisdiction.
 
